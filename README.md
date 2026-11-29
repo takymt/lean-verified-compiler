@@ -1,1 +1,1 @@
-# lean-wasm-compiler
+# lean-verified-compiler
