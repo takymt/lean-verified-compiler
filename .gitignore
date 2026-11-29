@@ -1,1 +1,4 @@
 /.lake
+
+.vscode/
+!.vscode/extensions.json
